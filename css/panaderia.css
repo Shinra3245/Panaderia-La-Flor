@@ -1,0 +1,240 @@
+/* --- General --- */
+html, body {
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+body {
+    font-family: "Tinos", serif;
+    background: url('../images/La_flor_logo_transparent.png') no-repeat center center fixed;
+    background-size: 500px; 
+    background-position: center; 
+    background-attachment: fixed;
+}
+
+/* --- Header --- */
+header {
+    background-color: #F78F42;
+    color: rgb(0, 0, 0);
+    padding: 5px;
+    border-bottom: 2px solid #8B0000;
+    width: 100%;
+}
+
+header .logo-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%; 
+    padding: 0 30px;
+}
+
+.logo {
+    height: 130px;
+    width: auto;
+}
+
+.logo-titulo h1 a {
+    text-decoration: none; 
+    color: black; 
+    font-family: 'Birthstone', cursive; 
+    font-size: 60px; 
+}
+
+.logo-titulo h1 a:hover {
+    color: #8B0000; 
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out; 
+}
+
+nav ul li a:hover {
+    color: #FFD700; 
+    text-decoration: underline; 
+    transform: scale(1.1); 
+}
+
+.iconos-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* --- Productos --- */
+.productos .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Ajustar el ancho de los productos para que se muestren en filas de dos */
+.producto {
+    width: calc(50% - 20px); /* Dos productos por fila */
+    max-width: 400px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.producto:hover {
+    transform: scale(1.05);
+}
+
+/* Ajuste de imágenes */
+.producto img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Ajuste del color de los textos */
+.producto h3 {
+    font-size: 1.2em;
+    color: #8B0000; /* Rojo oscuro */
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.producto p {
+    font-size: 1rem;
+    color: #5a2d0c; /* Marrón */
+    margin: 5px 0;
+}
+
+.precio {
+    font-size: 1.5em;
+    color: #8B0000;
+    font-weight: bold;
+}
+
+/* Precio y botón en línea */
+.precio-boton {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+
+/* Estilo del botón de compra */
+.comprar-boton {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background-color: #804040;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.comprar-boton:hover {
+    background-color: #5a1515;
+}
+
+/* Stock */
+.producto p strong {
+    display: block;
+    margin-top: 5px;
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: #4E1F1F;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    margin-top: 50px; /* Espaciado para evitar superposición */
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-item {
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.footer-links h3 {
+    margin-bottom: 10px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li a {
+    color: white;
+    text-decoration: none;
+    transition: transform 0.2s ease-in-out, text-decoration 0.2s ease-in-out;
+}
+
+.footer-links ul li a:hover {
+    transform: translateY(-3px);
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.redes {
+    margin-top: 20px;
+}
+
+.redes a {
+    margin: 0 10px;
+    display: inline-block;
+}
+
+/* Cuadro de Navegación  */
+.navegacion-blog {
+    text-align: left;
+    padding: 15px 10%;
+    font-size: 1.2rem;
+    color: #8B0000;
+    background: #f8f8f8;
+    border-left: 5px solid #8B0000;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+

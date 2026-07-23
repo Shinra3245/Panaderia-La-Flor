@@ -1,0 +1,72 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh; 
+    padding: 20px;
+    text-align: center;
+}
+
+.content-box {
+    background-color: #F7F7F7; 
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); 
+    padding: 30px;
+    max-width: 800px; 
+    margin-bottom: 30px;
+}
+
+
+.content-box h1 {
+    font-family: 'Birthstone', cursive;
+    font-size: 3em;
+    color: #F78F42;
+    margin-bottom: 20px;
+}
+
+/* Estilo para los párrafos */
+.content-box p {
+    font-family: 'Tinos', serif;
+    font-size: 1.2em;
+    color: #333;
+}
+
+/* Estilo para la imagen del logo */
+.logo {
+    width: 300px; /* Ajusta el tamaño de la imagen */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo para el footer */
+footer {
+    background-color: #4E1F1F; /* Fondo oscuro */
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    width: 100%;
+}
+
+footer p {
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Estilos para la imagen y contenido en el panel */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    .content-box {
+        width: 100%;
+        margin-bottom: 20px;
+        padding: 20px;
+    }
+
+    .logo {
+        width: 250px;
+    }
+}

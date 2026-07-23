@@ -1,0 +1,189 @@
+/* Cuadro de Navegación  */
+.navegacion-blog {
+    text-align: left;
+    padding: 15px 10%;
+    font-size: 1.2rem;
+    color: #8B0000;
+    background: #f8f8f8;
+    border-left: 5px solid #8B0000;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.banner {
+    position: relative;
+    background: url('../images/header_panaderia.jpg') no-repeat center center;
+    background-size: cover;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+.banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); 
+}
+.banner-content {
+    position: relative;
+    z-index: 2;
+}
+.banner h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.titulo-historia {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.historia-contenido {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.historia-columna {
+    flex: 1;
+    min-width: 300px;
+}
+
+.historia p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.cita {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #8b3d3d;
+    padding-top: 10px;
+    border-top: 2px solid #8b3d3d;
+    margin-top: 20px;
+}
+
+.historia-container {
+    max-width: 1100px;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.historia-container p {
+    text-align: justify;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.historia-container .destacado {
+    font-weight: bold;
+    color: #8B0000;
+}
+
+.mision {
+    text-align: center;
+    padding: 50px 0;
+    background-color: rgba(247, 241, 227, 0.7);
+}
+
+.mision-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mision-texto {
+    max-width: 800px;
+    margin-bottom: 30px;
+}
+
+.mision-imagenes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.mision-imagenes img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+.historia-section {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #4d2c2a;
+}
+.historia-title {
+    font-size: 36px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    color: white;
+}
+.historia-slider {
+    max-width: 60%;
+    margin: auto;
+    position: relative;
+}
+.historia-slide {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.historia-slider img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.texto-historia {
+    font-size: 18px;
+    margin-top: 15px;
+    padding: 0 20px;
+    text-align: center;
+    color: #f8f8f8;
+}
+.year-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+.caja-year {
+    background-color: #c29a7e; /* Color dorado suave */
+    color: #4d2c2a;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 12px 20px;
+    border: none;
+    margin: 0 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+}
+.caja-year:hover {
+    background-color: #a68269;
+}

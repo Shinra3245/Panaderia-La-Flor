@@ -1,0 +1,70 @@
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+.busqueda {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.busqueda input {
+    padding: 10px;
+    width: 60%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.busqueda button {
+    padding: 10px;
+    border: none;
+    background-color: #7a2c2c;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.sucursales {
+    text-align: center;
+    padding: 50px;
+    background-color: #fffaf0;
+}
+.grid-sucursales {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.sucursal {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+.sucursal:hover {
+    transform: scale(1.05);
+}
+.sucursal img {
+    width: 100%;
+    height: auto;
+}
+.sucursal p {
+    padding: 15px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Cuadro de Navegación  */
+.navegacion-blog {
+    text-align: left;
+    padding: 15px 10%;
+    font-size: 1.2rem;
+    color: #8B0000;
+    background: #f8f8f8;
+    border-left: 5px solid #8B0000;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+

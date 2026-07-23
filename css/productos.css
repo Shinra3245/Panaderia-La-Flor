@@ -1,0 +1,36 @@
+.productos {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.productos-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.categoria {
+    text-align: center;
+    width: 30%;
+}
+
+.categoria img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.categoria img:hover {
+    transform: scale(1.05);
+}
+/* Cuadro de Navegación  */
+.navegacion-blog {
+    text-align: left;
+    padding: 15px 10%;
+    font-size: 1.2rem;
+    color: #8B0000;
+    background: #f8f8f8;
+    border-left: 5px solid #8B0000;
+    margin: 20px 0;
+    font-weight: bold;
+}

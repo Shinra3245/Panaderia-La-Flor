@@ -1,0 +1,124 @@
+
+.navegacion-blog {
+    text-align: left;
+    padding: 15px 10%;
+    font-size: 1.2rem;
+    color: #8B0000;
+    background: #f8f8f8;
+    border-left: 5px solid #8B0000;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+/* Contenedor que centra el formulario sin afectar el body */
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh; /* Ajusta la altura sin afectar el navbar ni footer */
+}
+
+/* Caja del formulario */
+.container {
+    width: 90%;
+    max-width: 400px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+
+/* --- Contenedor Principal --- */
+.container {
+    width: 90%;
+    max-width: 400px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* --- Títulos --- */
+h2 {
+    font-size: 24px;
+    color: #2a5d94;
+    margin-bottom: 10px;
+}
+
+/* --- Estilo de los Inputs --- */
+input[type="email"],
+input[type="password"],
+input[type="text"],
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 2px solid #2a5d94;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #fffaf2;
+}
+
+/* --- Botón Principal --- */
+.btn-login {
+    background-color: #4CAF50; /* Verde para el botón */
+    color: white;
+    padding: 15px 32px; /* Espaciado dentro del botón */
+    font-size: 16px; /* Tamaño de la fuente */
+    border: none; /* Sin borde */
+    border-radius: 8px; /* Bordes redondeados */
+    cursor: pointer; /* Cambia el cursor al pasar sobre el botón */
+    transition: all 0.3s ease; /* Transición suave */
+    display: inline-flex;
+    justify-content: center; /* Centra el texto */
+    align-items: center; /* Alinea el texto verticalmente */
+}
+
+.btn-login:hover {
+    background-color: #45a049; /* Cambio de color cuando el mouse pasa sobre el botón */
+}
+
+.btn-login:active {
+    background-color: #388e3c; /* Color cuando se presiona el botón */
+    transform: scale(0.98); /* Efecto de reducción al presionar */
+}
+
+.btn-login:focus {
+    outline: none; /* Elimina el contorno del botón cuando es enfocado */
+}
+
+
+/* --- Enlaces del formulario --- */
+.link {
+    color: #2a5d94;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: underline;
+}
+
+.link:hover {
+    color: #fbc02d;
+}
+
+/* --- Mensajes de Error o Éxito --- */
+.alert {
+    padding: 10px;
+    background-color: #ff4d4d;
+    color: white;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+/* --- Diseño Responsive --- */
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+    }
+}
+
+

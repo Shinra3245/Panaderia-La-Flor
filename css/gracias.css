@@ -1,0 +1,54 @@
+body {
+    font-family: "Tinos", serif;
+    background: linear-gradient(to bottom, #fff5e6, #ffe0b2);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.gracias {
+    background: white;
+    border: 3px solid #f7b267;
+    border-radius: 15px;
+    padding: 40px;
+    text-align: center;
+    max-width: 600px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.gracias h1 {
+    color: #a94442;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.gracias p {
+    font-size: 1.2rem;
+    color: #5a2d0c;
+    margin-bottom: 30px;
+}
+
+.gracias a {
+    text-decoration: none;
+    background-color: #f78f42;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background 0.3s;
+    font-size: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.gracias a:hover {
+    background-color: #d86b1c;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
